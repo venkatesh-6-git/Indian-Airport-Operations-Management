@@ -112,52 +112,37 @@ def create_passenger_details(request):
     subject = "Booking Successful - Indian Airport"
 
     message = f"""
-Dear {passenger_name},
+        Dear {passenger_name},
 
-Congratulations! Your flight booking has been successfully confirmed.
+        Congratulations! Your flight booking has been successfully confirmed.
 
-BOOKING DETAILS
+        BOOKING DETAILS
 
-Passenger Name: {passenger_name}
-Flight Number: {flight.flight_number}
-Airline: {flight.airline}
-Source: {flight.source}
-Destination: {flight.destination}
-Departure Date: {flight.departure_date}
-Departure Time: {flight.departure_time}
-Arrival Date: {flight.arrival_date}
-Arrival Time: {flight.arrival_time}
-Seat Number: {seat_number}
+        Passenger Name: {passenger_name}
+        Flight Number: {flight.flight_number}
+        Airline: {flight.airline}
+        Source: {flight.source}
+        Destination: {flight.destination}
+        Departure Date: {flight.departure_date}
+        Departure Time: {flight.departure_time}
+        Arrival Date: {flight.arrival_date}
+        Arrival Time: {flight.arrival_time}
+        Seat Number: {seat_number}
 
-Thank you for choosing Indian Airport.
+        Thank you for choosing Indian Airport.
 
-We wish you a safe and pleasant journey!
+        We wish you a safe and pleasant journey!
 
-Regards,
-Indian Airport Operations Management System
-"""
-
+        Regards,
+        Indian Airport Operations Management System
+        """
     try:
-        send_mail(
-            subject,
-            message,
-            settings.DEFAULT_FROM_EMAIL,
-            [passenger_email],
-            fail_silently=True
-        )
+        result = send_mail(subject, message,settings.DEFAULT_FROM_EMAIL,[passenger_email],fail_silently=False)
 
-        print("Booking confirmation email sent successfully")
+        print("Email result:", result)
 
     except Exception as e:
-        print("Email sending failed:", e)
-
-    return Response({'msg': 'success'})
-
-
-
-
-
-
+        print("Email sending failed:", str(e))
 
 
 
@@ -322,7 +307,7 @@ def show_passenger_ticket(request, id=None):
                         message,
                         settings.DEFAULT_FROM_EMAIL,
                         [passenger.email],
-                        fail_silently=True
+                        fail_silently=False
                     )
 
                     print("Email sent to:", passenger.email)
