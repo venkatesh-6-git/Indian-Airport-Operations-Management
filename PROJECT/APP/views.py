@@ -137,12 +137,13 @@ def create_passenger_details(request):
         Indian Airport Operations Management System
         """
     try:
-        result = send_mail(subject, message,settings.DEFAULT_FROM_EMAIL,[passenger_email],fail_silently=True)
+        result = send_mail(subject, message,settings.DEFAULT_FROM_EMAIL,[passenger_email],fail_silently=False)
 
         print("Email result:", result)
 
     except Exception as e:
         print("Email sending failed:", str(e))
+        return Response({'msg':'success'})
 
 
 
@@ -307,7 +308,7 @@ def show_passenger_ticket(request, id=None):
                         message,
                         settings.DEFAULT_FROM_EMAIL,
                         [passenger.email],
-                        fail_silently=True
+                        fail_silently=False
                     )
 
                     print("Email sent to:", passenger.email)
