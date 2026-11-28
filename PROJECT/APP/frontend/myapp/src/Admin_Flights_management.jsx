@@ -72,7 +72,7 @@ const Admin_Flights_management = () => {
 
     function admin_flights() {
 
-        fetch('https://indian-airport-operations-management.onrender.comhttps://indian-airport-operations-management.onrender.com/api/v1/flights/')
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/flights/')
             .then((resp) => resp.json())
             .then((data) => setAdminflights(data.data))
             .catch((error) => console.log(error))
@@ -95,7 +95,7 @@ const Admin_Flights_management = () => {
 
     function admin_flight_search() {
 
-        fetch('https://indian-airport-operations-management.onrender.comhttps://indian-airport-operations-management.onrender.com/api/v1/admin_flight_search/', {
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/admin_flight_search/', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
@@ -117,7 +117,7 @@ const Admin_Flights_management = () => {
 
     function admin_flight_search_only_source_destination() {
 
-        fetch('https://indian-airport-operations-management.onrender.comhttps://indian-airport-operations-management.onrender.com/api/v1/admin_flight_search/', {
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/admin_flight_search/', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
@@ -176,7 +176,7 @@ const Admin_Flights_management = () => {
 
     function admin_is_adding_flight() {
 
-        fetch('https://indian-airport-operations-management.onrender.comhttps://indian-airport-operations-management.onrender.com/api/v1/admin_adding_flight/', {
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/admin_adding_flight/', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
@@ -252,7 +252,7 @@ const Admin_Flights_management = () => {
 
     function update_flight_data() {
 
-        fetch(`https://indian-airport-operations-management.onrender.comhttps://indian-airport-operations-management.onrender.com/api/v1/flights/${editflightid}/`, {
+        fetch(`https://indian-airport-operations-management.onrender.com/api/v1/flights/${editflightid}/`, {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
@@ -295,7 +295,7 @@ const Admin_Flights_management = () => {
 
     function delete_flight(id) {
 
-        fetch(`https://indian-airport-operations-management.onrender.comhttps://indian-airport-operations-management.onrender.com/api/v1/flights/${id}/`, {
+        fetch(`https://indian-airport-operations-management.onrender.com/api/v1/flights/${id}/`, {
             method: 'DELETE'
         })
             .then((resp) => {
