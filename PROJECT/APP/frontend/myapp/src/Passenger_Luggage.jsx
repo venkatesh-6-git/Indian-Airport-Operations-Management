@@ -11,7 +11,7 @@ const Passenger_Luggage = () => {
     // Getting passenger booking data
     function getting_passenger_data() {
 
-        fetch('http://127.0.0.1:8000/api/v1/display_ticket')
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/display_ticket')
             .then((resp) => resp.json())
             .then((data) => {
                 console.log(data)
@@ -50,7 +50,7 @@ const Passenger_Luggage = () => {
             return
         }
 
-        fetch('http://127.0.0.1:8000/api/v1/posting_luggage/', {
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/posting_luggage/', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json'

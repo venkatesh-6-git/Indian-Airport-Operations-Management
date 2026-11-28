@@ -38,7 +38,7 @@ const Runway_Management = () => {
 
 
     function runway_data_fetching(){
-        fetch('http://127.0.0.1:8000/api/v1/runway/')
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/runway/')
         .then((resp)=>resp.json())
         .then((data)=>setrunwaydata(data))
         .catch((error)=>console.log(error))
@@ -50,7 +50,7 @@ const Runway_Management = () => {
 
 
     function add_runway(){
-        fetch('http://127.0.0.1:8000/api/v1/runway/',{
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/runway/',{
             method:'POST',
             headers:{'Content-Type':'application/json'},
             body:JSON.stringify({
@@ -95,7 +95,7 @@ const Runway_Management = () => {
 
 
     function update(){
-        fetch(`http://127.0.0.1:8000/api/v1/runway/${editrunwayid}/`,{
+        fetch(`https://indian-airport-operations-management.onrender.com/api/v1/runway/${editrunwayid}/`,{
             method:'PUT',
             headers:{'Content-Type':'application/json'},
             body:JSON.stringify({
@@ -123,7 +123,7 @@ const Runway_Management = () => {
 
 
     function delete_runway(id){
-        fetch(`http://127.0.0.1:8000/api/v1/runway/${id}/`,{
+        fetch(`https://indian-airport-operations-management.onrender.com/api/v1/runway/${id}/`,{
             method:'DELETE',
 
         })

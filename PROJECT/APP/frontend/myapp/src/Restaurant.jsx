@@ -23,7 +23,7 @@ const Admin_Restaurants_Management = () => {
 
     const [editId, setEditId] = useState(null)
 
-    const api_url = 'http://127.0.0.1:8000/api/v1/airport_restaurants/'
+    const api_url = 'https://indian-airport-operations-management.onrender.com/api/v1/airport_restaurants/'
 
     // DISPLAY RESTAURANTS
 

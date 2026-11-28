@@ -17,7 +17,7 @@ const Display_Flights = () => {
 
     // Fetch all flights
     function fetching_flights() {
-        fetch('http://127.0.0.1:8000/api/v1/flights/')
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/flights/')
             .then((response) => response.json())
             .then((data) => setFlights(data.data))
             .catch((error) => console.log(error));
@@ -29,7 +29,7 @@ const Display_Flights = () => {
 
     // Normal flight search
     function normal_search() {
-        fetch('http://127.0.0.1:8000/api/v1/search/', {
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/search/', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
@@ -45,7 +45,7 @@ const Display_Flights = () => {
 
     // Price-based flight search
     function price_search() {
-        fetch('http://127.0.0.1:8000/api/v1/search/', {
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/search/', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({

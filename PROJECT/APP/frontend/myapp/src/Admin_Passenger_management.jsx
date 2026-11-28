@@ -40,7 +40,7 @@ function admin_editing_departure_time(passenger){
 
 
 function admin_updating(){
-    fetch(`http://127.0.0.1:8000/api/v1/fetch_passengers/${editpassengerid}/`,{
+    fetch(`https://indian-airport-operations-management.onrender.com/api/v1/fetch_passengers/${editpassengerid}/`,{
         method:'PUT',
         headers:{'Content-Type':'application/json'},
         body:JSON.stringify({
@@ -68,7 +68,7 @@ function admin_updating(){
 
 
     function fetch_passengers_details(){
-        fetch('http://127.0.0.1:8000/api/v1/fetch_passengers/')
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/fetch_passengers/')
         .then((resp)=>resp.json())
         .then((data)=>setPassengerdetails(data))
         .catch((error)=>console.log(error))
@@ -83,7 +83,7 @@ function admin_updating(){
 
 
     function admin_search_passenger(){
-        fetch('http://127.0.0.1:8000/api/v1/admin_searching_passenger/',{
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/admin_searching_passenger/',{
             method:'POST',
             headers:{'Content-Type':'application/json'},
             body:JSON.stringify({adminsearchpassenger:adminsearchpassenger})
@@ -98,7 +98,7 @@ function admin_updating(){
 
 
     function admin_deleteting_passenger(id){
-        fetch(`http://127.0.0.1:8000/api/v1/delete_passenger/${id}/`,{
+        fetch(`https://indian-airport-operations-management.onrender.com/api/v1/delete_passenger/${id}/`,{
             method:'DELETE'
         })
         .then((resp)=>resp.json())

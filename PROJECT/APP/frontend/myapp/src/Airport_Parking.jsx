@@ -8,7 +8,7 @@ function AirportParking() {
     const navigate=useNavigate()
 
     useEffect(() => {
-        fetch('http://127.0.0.1:8000/api/v1/airport_parking/')
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/airport_parking/')
             .then((response) => response.json())
             .then((data) => {
                 setParkingdata(data);
@@ -21,7 +21,7 @@ function AirportParking() {
 
 
     function search_airport_vehicle() {
-    fetch('http://127.0.0.1:8000/api/v1/search_airport_vehicle/', {
+    fetch('https://indian-airport-operations-management.onrender.com/api/v1/search_airport_vehicle/', {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json'
@@ -45,7 +45,7 @@ function AirportParking() {
 function show_all_vehicles() {
     setSearchvehicle('');
 
-    fetch('http://127.0.0.1:8000/api/v1/airport_parking/')
+    fetch('https://indian-airport-operations-management.onrender.com/api/v1/airport_parking/')
         .then((response) => response.json())
         .then((data) => {
             setParkingdata(data);
@@ -58,7 +58,7 @@ function show_all_vehicles() {
 
 function delete_airport_vehicle(id) {
 
-    fetch( `http://127.0.0.1:8000/api/v1/delete_airport_vehicle/${id}/`, {
+    fetch( `https://indian-airport-operations-management.onrender.com/api/v1/delete_airport_vehicle/${id}/`, {
         method: 'DELETE'
     })
     .then((response) => {

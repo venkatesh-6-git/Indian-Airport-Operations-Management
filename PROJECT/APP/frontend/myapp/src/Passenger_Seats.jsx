@@ -26,7 +26,7 @@ const Passenger_Seats = () => {
 
     function post_passenger_details(){
        
-        fetch('http://127.0.0.1:8000/api/v1/passengers_data/',{
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/passengers_data/',{
             method:'POST',
             headers:{'Content-Type':'application/json'},
             body:JSON.stringify({...data,seatnumber:seatnumber})

@@ -13,7 +13,7 @@ const Admin_Luggage_management = () => {
     const [numberOfBags, setNumberOfBags] = useState('');
     const [totalWeight, setTotalWeight] = useState('');
 
-    const API = 'http://127.0.0.1:8000/api/v1/admin_luggage/';
+    const API = 'https://indian-airport-operations-management.onrender.com/api/v1/admin_luggage/';
 
 
     // DISPLAY ALL LUGGAGE

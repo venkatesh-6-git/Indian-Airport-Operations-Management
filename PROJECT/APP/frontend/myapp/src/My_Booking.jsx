@@ -9,7 +9,7 @@ const My_Booking = () => {
     const navigate = useNavigate();
 
     function passenger_ticket() {
-        fetch('http://127.0.0.1:8000/api/v1/display_ticket/')
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/display_ticket/')
         .then((resp) => resp.json())
         .then((data) => setTicket(data))
         .catch((error) => console.log(error))

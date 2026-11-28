@@ -8,7 +8,7 @@ const My_Lugguage = () => {
     const[passenerticketandlugguage,setPassengerticketandlugguage] =useState([])
 
     function show_passengger_luggage(){
-        fetch('http://127.0.0.1:8000/api/v1/posting_luggage/')
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/posting_luggage/')
         .then((r)=>r.json())
         .then((data)=>setPassengerticketandlugguage(data))
         .catch((error)=>console.log(error))

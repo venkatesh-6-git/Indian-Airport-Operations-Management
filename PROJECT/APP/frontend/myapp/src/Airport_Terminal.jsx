@@ -17,7 +17,7 @@ const Airport_Terminal = () => {
     // Fetch terminal details
 
     function fetch_terminal_data() {
-        fetch('http://127.0.0.1:8000/api/v1/terminal_data/')
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/terminal_data/')
             .then((resp) => resp.json())
             .then((data) => setTerminaldata(data))
             .catch((error) => console.log(error))
@@ -44,7 +44,7 @@ const Airport_Terminal = () => {
 
     function admin_adding_terminal() {
 
-        fetch('http://127.0.0.1:8000/api/v1/terminal_data/', {
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/terminal_data/', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json'
@@ -93,7 +93,7 @@ const Airport_Terminal = () => {
 
     function admin_updating_terminal() {
 
-        fetch(`http://127.0.0.1:8000/api/v1/terminal_data/${editterminalid}/`, {
+        fetch(`https://indian-airport-operations-management.onrender.com/api/v1/terminal_data/${editterminalid}/`, {
             method: 'PUT',
             headers: {
                 'Content-Type': 'application/json'
@@ -132,7 +132,7 @@ const Airport_Terminal = () => {
 
         if (window.confirm('Are you sure you want to delete this terminal?')) {
 
-            fetch(`http://127.0.0.1:8000/api/v1/terminal_data/${id}/`, {
+            fetch(`https://indian-airport-operations-management.onrender.com/api/v1/terminal_data/${id}/`, {
                 method: 'DELETE'
             })
             .then((resp) => {

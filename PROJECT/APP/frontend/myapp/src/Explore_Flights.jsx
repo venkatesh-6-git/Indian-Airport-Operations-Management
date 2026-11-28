@@ -11,7 +11,7 @@ const Explore_Flights = () => {
 
 
     function explore_flights(){
-        fetch('http://127.0.0.1:8000/api/v1/flights/')
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/flights/')
         .then((resp)=>resp.json())
         .then((data)=>setExploreflights(data.data))
         .catch((error)=>console.log(error))

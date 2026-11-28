@@ -66,7 +66,7 @@ const [departmentDropdown, setDepartmentDropdown] = useState(false)
 
 
     function retriving_airport_staff(){
-        fetch('http://127.0.0.1:8000/api/v1/airport_staff/')
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/airport_staff/')
         .then((res)=>res.json())
         .then((data)=>setAirportstaff(data))
         .catch((error)=>console.log(error))
@@ -80,7 +80,7 @@ const [departmentDropdown, setDepartmentDropdown] = useState(false)
     // admin posting employe details to backend
 
     function posting_employe_details(){
-        fetch('http://127.0.0.1:8000/api/v1/airport_staff/',{
+        fetch('https://indian-airport-operations-management.onrender.com/api/v1/airport_staff/',{
             method:'POST',
             headers:{'Content-Type':'application/json'},
             body:JSON.stringify({
@@ -104,7 +104,7 @@ const [departmentDropdown, setDepartmentDropdown] = useState(false)
 
 //  admin searching employee
   function admin_searching_employee(){
-    fetch('http://127.0.0.1:8000/api/v1/admin_searching/',{
+    fetch('https://indian-airport-operations-management.onrender.com/api/v1/admin_searching/',{
         method:'POST',
         headers:{'Content-Type':'application/json'},
         body:JSON.stringify({'employee_department':adminsearchemployee})
@@ -141,7 +141,7 @@ const [departmentDropdown, setDepartmentDropdown] = useState(false)
 
 
   function admin_editing_employee(){
-    fetch(`http://127.0.0.1:8000/api/v1/airport_staff/${editemployeeid}/`,{
+    fetch(`https://indian-airport-operations-management.onrender.com/api/v1/airport_staff/${editemployeeid}/`,{
         method:'PUT',
         headers:{'Content-Type':'application/json'},
         body:JSON.stringify({
@@ -169,7 +169,7 @@ const [departmentDropdown, setDepartmentDropdown] = useState(false)
   //admin deleting employee
 
   function admin_deleting(id){
-    fetch(`http://127.0.0.1:8000/api/v1/airport_staff/${id}/`,{
+    fetch(`https://indian-airport-operations-management.onrender.com/api/v1/airport_staff/${id}/`,{
          method:'DELETE'
          
     })

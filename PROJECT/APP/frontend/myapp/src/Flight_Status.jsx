@@ -8,7 +8,7 @@ const Flight_Status = () => {
     const navigate =useNavigate()
 
     function displaying_flight_status(){
-    fetch('http://127.0.0.1:8000/api/v1/display_ticket/')
+    fetch('https://indian-airport-operations-management.onrender.com/api/v1/display_ticket/')
     .then((res)=>res.json())
     .then((data)=>setFlightstatus(data))
     .catch((error)=>console.log(error))
