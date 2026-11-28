@@ -143,7 +143,7 @@ Indian Airport Operations Management System
             message,
             settings.DEFAULT_FROM_EMAIL,
             [passenger_email],
-            fail_silently=False
+            fail_silently=True
         )
 
         print("Booking confirmation email sent successfully")
