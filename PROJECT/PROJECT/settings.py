@@ -186,13 +186,11 @@ EMAIL_HOST_PASSWORD = 'xxsfbubgwzqypdnq'
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
-
 STORAGES = {
     "staticfiles": {
-        "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
+        "BACKEND": "whitenoise.storage.CompressedStaticFilesStorage",
     },
 }
-
 
 
 LOGGING = {
