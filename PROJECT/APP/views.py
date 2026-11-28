@@ -322,7 +322,7 @@ def show_passenger_ticket(request, id=None):
                         message,
                         settings.DEFAULT_FROM_EMAIL,
                         [passenger.email],
-                        fail_silently=False
+                        fail_silently=True
                     )
 
                     print("Email sent to:", passenger.email)

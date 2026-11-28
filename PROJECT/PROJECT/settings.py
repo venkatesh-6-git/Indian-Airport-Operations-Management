@@ -46,6 +46,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'rest_framework',
     'corsheaders',
+    'anymail',
     'APP',
 
 ]
@@ -175,23 +176,21 @@ MAILERS = {
 
 # email configuration
 
-EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+EMAIL_BACKEND = "anymail.backends.resend.EmailBackend"
 
-EMAIL_HOST = 'smtp.gmail.com'
-EMAIL_PORT = 587
-EMAIL_USE_TLS = True
+ANYMAIL = {
+    "RESEND_API_KEY": os.environ.get("RESEND_API_KEY"),
+}
 
-EMAIL_HOST_USER = 'IndianAirport9999@gmail.com'
-EMAIL_HOST_PASSWORD = 'xxsfbubgwzqypdnq' 
+DEFAULT_FROM_EMAIL = "onboarding@resend.dev"
 
-DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
 
 STORAGES = {
     "staticfiles": {
         "BACKEND": "whitenoise.storage.CompressedStaticFilesStorage",
     },
 }
-
 
 LOGGING = {
     'version': 1,
@@ -209,3 +208,7 @@ LOGGING = {
         },
     },
 }
+
+
+
+DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
