@@ -25,7 +25,7 @@ class Flights(models.Model):
 class Passenger_Ticket_Details(models.Model):
  
     booking_id = models.UUIDField(default=uuid.uuid4,unique=True,editable=False )
-    user=models.ForeignKey(User,on_delete=models.CASCADE,default=1)
+    user=models.ForeignKey(User,on_delete=models.CASCADE,null=True,blank=True)
     flight=models.ForeignKey(Flights,on_delete=models.CASCADE)
     name=models.CharField(max_length=200)
     email=models.EmailField()
