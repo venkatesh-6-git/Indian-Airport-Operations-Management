@@ -11,8 +11,7 @@ mysqlclient==2.2.4
 numpy==2.0.0
 pandas==2.2.2
 pillow==10.4.0
-psycopg==3.3.9
-psycopg-binary==3.3.9
+
 python-dateutil==2.9.0.post0
 pytz==2024.1
 requests==2.32.3
@@ -22,5 +21,6 @@ sqlparse==0.5.1
 typing_extensions==4.16.0
 tzdata==2024.1
 urllib3==2.2.2
-psycopg[binary]
+psycopg[binary]==3.3.9
 gunicorn==27.0.1
+python-dotenv==1.0.1
