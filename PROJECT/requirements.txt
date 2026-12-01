@@ -23,3 +23,4 @@ typing_extensions==4.16.0
 tzdata==2024.1
 urllib3==2.2.2
 psycopg[binary]
+gunicorn==27.0.1
