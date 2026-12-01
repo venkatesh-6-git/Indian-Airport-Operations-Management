@@ -10,14 +10,22 @@ class Migration(migrations.Migration):
     ]
 
     operations = [
-        migrations.AlterField(
+        migrations.RemoveField(
             model_name='flights',
             name='arrival_date',
-            field=models.DateField(),
         ),
-        migrations.AlterField(
+        migrations.RemoveField(
             model_name='flights',
             name='departure_date',
-            field=models.DateField(),
+        ),
+        migrations.AddField(
+            model_name='flights',
+            name='arrival_date',
+            field=models.DateField(null=True, blank=True),
+        ),
+        migrations.AddField(
+            model_name='flights',
+            name='departure_date',
+            field=models.DateField(null=True, blank=True),
         ),
     ]

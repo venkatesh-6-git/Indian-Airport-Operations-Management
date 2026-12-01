@@ -10,13 +10,13 @@ class Migration(migrations.Migration):
     operations = [
         migrations.RunSQL(
             sql="""
-                ALTER TABLE APP_passenger_ticket_details
-                MODIFY flight_number VARCHAR(20) NULL,
-                MODIFY source VARCHAR(200) NULL,
-                MODIFY destination VARCHAR(200) NULL,
-                MODIFY duration VARCHAR(20) NULL,
-                MODIFY travel_date DATE NULL,
-                MODIFY price DOUBLE NULL;
+                ALTER TABLE "APP_passenger_ticket_details"
+                ALTER COLUMN flight_number DROP NOT NULL,
+                ALTER COLUMN source DROP NOT NULL,
+                ALTER COLUMN destination DROP NOT NULL,
+                ALTER COLUMN duration DROP NOT NULL,
+                ALTER COLUMN travel_date DROP NOT NULL,
+                ALTER COLUMN price DROP NOT NULL;
             """,
             reverse_sql=migrations.RunSQL.noop,
         ),
